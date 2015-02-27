@@ -14,3 +14,6 @@ So that I can plan my catering order
 As an administrator of the Saffron Strand website  
 I want to be able to login and add, edit, and delete items from the menu  
 So that I can keep my menu up to date
+
+Lo-Fi Mockups
+![](http://i.imgur.com/hL4aw14.jpg)
