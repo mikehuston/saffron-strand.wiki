@@ -16,9 +16,9 @@ As a admin user of Saffron Strand Catering
 I want to be able to add food items to a menu  
 So that I can show my customers my catering offers and keep menus up to date
 
-As an admin user of Saffron Strand Catering  
-I want to be able to delete menu items  
-So that I can make sure my menus reflect our current kitchen supplies
+As an admin user of the Saffron Strand Catering  
+I want to be able to edit details of food items  
+So that I can keep food items up to date with my latest information
 
 As an admin user of Saffron Strand Catering  
 I want to be able to delete menu items  
