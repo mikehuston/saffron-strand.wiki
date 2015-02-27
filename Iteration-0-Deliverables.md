@@ -1,6 +1,7 @@
 Iteration 0 Deliverables
 
 Entry Interview: https://www.youtube.com/watch?v=muIetAqQzjI&feature=youtu.be
+Pivotal Tracker: https://www.pivotaltracker.com/n/projects/1288466
 
 User stories:  
 As a user of the Saffron Strand website  
