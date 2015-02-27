@@ -12,9 +12,17 @@ As a user of the Saffron Strand website
 I want to be able to view the catering menu offerings  
 So that I can plan my catering order
 
-As an administrator of the Saffron Strand website  
-I want to be able to login and add, edit, and delete items from the menu  
-So that I can keep my menu up to date
+As a admin user of Saffron Strand Catering  
+I want to be able to add food items to a menu  
+So that I can show my customers my catering offers and keep menus up to date
+
+As an admin user of Saffron Strand Catering  
+I want to be able to delete menu items  
+So that I can make sure my menus reflect our current kitchen supplies
+
+As an admin user of Saffron Strand Catering  
+I want to be able to delete menu items  
+So that I can make sure my menus reflect our current kitchen supplies
 
 Lo-Fi Mockups
 ![](http://i.imgur.com/hL4aw14.jpg)
