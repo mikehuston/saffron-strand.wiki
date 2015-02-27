@@ -2,7 +2,7 @@ Iteration 0 Deliverables
 
 Entry Interview: https://www.youtube.com/watch?v=muIetAqQzjI&feature=youtu.be
 
-User stories:
+User stories:  
 As a user of the Saffron Strand website  
 I want to be able to navigate to the catering webpage  
 So that I can learn more about Saffron Strand catering
